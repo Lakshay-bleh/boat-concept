@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Louder: unofficial boAt concept by Lakshay Jain (not affiliated)</title>
+<meta name="description" content="Unofficial concept by Lakshay Jain, not affiliated with boAt. A page where the scroll is the volume knob, and the neighbour can hear it.">
+<meta property="og:title" content="Louder. An unofficial boAt concept">
+<meta property="og:description" content="Your scroll is the volume knob. The neighbour can hear it. Unofficial concept by Lakshay Jain, not affiliated with boAt.">
+<meta property="og:image" content="https://lakshay-bleh.github.io/boat-concept/share.jpg">
+<meta name="theme-color" content="#120a24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ff2f1f'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ffd000'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23120a24'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<p class="banner">Unofficial concept by Lakshay Jain, not affiliated with boAt</p>
+<header class="top"><a class="name" href="#boom" data-go="0">boAt</a><nav><a href="#jump" data-go="3.2">Make it jump</a><button id="snd" type="button" aria-pressed="false">Sound off</button></nav></header>
+<canvas id="gl" aria-hidden="true"></canvas>
+<p class="vol" aria-hidden="true"><span>Volume</span><i id="bars"></i><b id="num">1</b></p>
+
+<main>
+<section id="boom" data-h="2" style="--b:#ff2f1f;--k:#fff4de"><h1>Boom</h1>
+  <p class="cap" data-a="-1" data-b=".22">Your scroll is my volume knob.</p><p class="cap" data-a=".3" data-b=".62">[bass]</p><p class="cap" data-a=".68" data-b=".93">[personal space ends]</p></section>
+<section id="stay" data-h="2" style="--b:#25c7ff;--k:#ffb35c"><h2>Stay.</h2><p class="cap" data-a="1.1" data-b="1.36">Sit. Good chai.</p><p class="cap" data-a="1.4" data-b="1.56">[does not stay]</p><p class="cap" data-a="1.6" data-b="1.76">[slow, sad music]</p></section>
+<section id="hmm" data-h="2.1" style="--b:#e8791c;--k:#6a2cf5"><h2>Hmmm</h2><p class="cap" data-a="2.12" data-b="2.68"><span class="mouse">Drag the sand sideways.</span><span class="touch">Swipe the sand sideways.</span> It hears you.</p><p class="cap" data-a="2.76" data-b="2.92">[sand, humming]</p></section>
+<section id="jump" data-h="1.8" style="--b:#ff4fae;--k:#ffd000"><h2>Jump</h2><p class="cap" data-a="3.1" data-b="3.93"><span class="mouse">Click it. Hold it. Be mean.</span><span class="touch">Tap it. Hold it. Be mean.</span> <b id="hits"></b></p></section>
+<section id="sorry" data-h="2.4" style="--b:#ffd000;--k:#1c3cff"><h2>Sorry. Not sorry.</h2><p class="cap up" data-a="4.03" data-b="4.14">[silence. suspicious silence.]</p><p class="cap up" data-a="4.17" data-b="4.52">[neighbour has opinions]</p><p class="cap up" data-a="4.8" data-b="4.95">[neighbour needs a new broom]</p></section>
+<section id="ear" data-h="2.4" style="--b:#00b566;--k:#fff4de"><h2>Turn it down</h2><p class="cap" data-a="5.05" data-b="5.24">Mummy: “Turn it down!”</p><p class="cap" data-a="5.27" data-b="5.5">[in one ear]</p><p class="cap" data-a="5.54" data-b="5.8">[out the other]</p><p class="cap" data-a="5.89" data-b="5.985">[peace]</p></section>
+<section id="sturdy" data-h="2.1" style="--b:#ff5a4a;--k:#fff4de"><h2>Sturdy.</h2><p class="cap" data-a="6.06" data-b="6.2">This page is nailed down.</p><p class="cap" data-a="6.26" data-b="6.44">[ping]</p><p class="cap" data-a="6.5" data-b="6.72">[it was not]</p></section>
+<section id="loud" data-h="2.2" style="--b:#1c3cff;--k:#ffd000"><h2>Louder</h2><p class="cap" data-a="7.12" data-b="7.8">[every speaker at once]</p></section>
+<section id="cut" data-h="2.35" style="--b:#120a24;--k:#ff2f1f"><h2>Power cut. Cute.</h2><p class="cap" data-a="8.03" data-b="8.2">[power cut]</p><p class="cap" data-a="8.27" data-b="8.44">I run on battery.</p>
+  <div class="real" data-a="8.66" data-b="8.985"><p class="cap2">So do these.</p><ul id="shop"></ul></div></section>
+<section id="song" data-h="2.1" style="--b:#ffd000;--k:#ff2f1f"><h2>Song name?</h2><p class="cap up" data-a="9.06" data-b="9.3">[behaving]</p><p class="cap up" data-a="9.33" data-b="9.52">[oh no]</p><p class="cap up" data-a="9.72" data-b="12">[neighbour has a request]</p></section>
+</main>
+
+<footer>
+  <p>Unofficial concept by Lakshay Jain, not affiliated with boAt. Nothing is sold or collected here. boAt and its product names belong to their owner. The speaker, the broom, the chai and everything else is an original drawing, not one of their products, and every sound is made in code.</p>
+  <p>Product names and playback hours come from <a href="https://www.boat-lifestyle.com/" rel="noopener">boat-lifestyle.com</a>, the real site.</p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
